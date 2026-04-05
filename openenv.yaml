@@ -1,0 +1,22 @@
+name: vlsi_power_env
+
+description: AI environment for optimizing chip power
+
+state:
+  - power
+  - temperature
+  - frequency
+  - load
+
+actions:
+  - increase_freq
+  - decrease_freq
+  - reduce_voltage
+
+tasks:
+  easy:
+    goal: "Keep temperature below 70°C"
+  medium:
+    goal: "Balance power and performance"
+  hard:
+    goal: "Optimize under dynamic load"
